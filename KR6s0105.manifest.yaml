@@ -1,0 +1,153 @@
+canonical_identifier: bkk:krp/KR6s0105/v1
+canonical_location: https://kanripo.org/bkk/KR6s0105/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 傳教大師將來台州錄
+  identifiers:
+    alt_id:
+    - T55n2159
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T55/T55n2159.xml
+    old_id: T55n2159
+  edition:
+    short: bkk
+editions:
+- short: 大
+  label: 大
+  source_xml_id: wit.orig
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6s0105_000.yaml, hash: 'sha256:d23662b26230de475278b9044e56bee337bd44951786d308ebaac60a579661b8'}
+  - {seq: 1, filename: KR6s0105_001.yaml, hash: 'sha256:6d9da2ed51257042829cd0415fa59bc443e8e8387cdf794ee0594aa9f50ee128'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6s0105_000.markers.yaml, hash: 'sha256:41768996ab130e9fa55faa4f936c14d92fab87d5a0a952a39f5d237bebec95d1'}
+  - {seq: 1, role: markers, filename: assets/KR6s0105_001.markers.yaml, hash: 'sha256:c77d54aa27fb9245f99678c1b481cc13de710f8e4db68d9a16fc7dc62543b356'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6s0105_T_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: 傳教大師將來目錄
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6s0105_T_000-mulu-2
+    span:
+    - front
+    - 8
+    - 8
+  label: 刻根本大師將來錄序
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6s0105_T_000-mulu-3
+    span:
+    - front
+    - 193
+    - 193
+  label: 進官錄上表
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6s0105_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 3121
+  label: 傳教大師將來台州錄
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6s0105_T_001-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 傳教大師將來台州錄
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6s0105_T_001-mulu-2
+    span:
+    - body
+    - 0
+    - 0
+  label: 最澄等勘定疏記目錄
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6s0105_T_001-mulu-3
+    span:
+    - body
+    - 1823
+    - 1823
+  label: 天台闕本目錄
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6s0105_T_001-mulu-4
+    span:
+    - body
+    - 2016
+    - 2016
+  label: 天台隨部目錄
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6s0105_T_001-mulu-5
+    span:
+    - body
+    - 2300
+    - 2300
+  label: 天台疏點經目錄
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6s0105_T_001-mulu-6
+    span:
+    - body
+    - 2373
+    - 2373
+  label: 大乘經律并陀羅尼目錄
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6s0105_T_001-mulu-7
+    span:
+    - body
+    - 2531
+    - 2531
+  label: 別家抄記等目錄
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6s0105_T_001-mulu-8
+    span:
+    - body
+    - 2671
+    - 2671
+  label: 後記
+  type: mulu
+  level: 1
+hash: sha256:32a3da701d5a41badc521d3a052d0b75f63550656032fe02e01ceb910dd5aead
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
