@@ -21,17 +21,17 @@ editions:
 - short: T
 assets:
   parts:
-  - {seq: 0, filename: KR6s0105_000.yaml, hash: 'sha256:4f7a7b819607545887f49a57a486db0ea8d12024932631562c3a7214d80aa78a'}
+  - {seq: 0, filename: KR6s0105_000.yaml, hash: 'sha256:9ce9902fc30608db2782b37deb8ddaef25d7a46fbb491e17f2a892fa4155b1e0'}
   - {seq: 1, filename: KR6s0105_001.yaml, hash: 'sha256:7cbdadc09e4ed251965e4f3430c24bf7d8d450543b198c62be8e74f2c4480700'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6s0105_000.markers.yaml, hash: 'sha256:82532b555d39430ca7b75c1f275ab604a8db2e40225c951e2896b55c48ee90fe'}
+  - {seq: 0, role: markers, filename: assets/KR6s0105_000.markers.yaml, hash: 'sha256:be5dd3fd51ba92d8fab26b43719c8ea805e6956ffe62c5fec91ff7f82fd79595'}
   - {seq: 1, role: markers, filename: assets/KR6s0105_001.markers.yaml, hash: 'sha256:a9e0566a8ecb4a7792e2e2cf65b42e70f69ce77baac74f898c7376e49174c3d3'}
 table_of_contents:
 - ref:
     seq: 0
     marker_id: KR6s0105_T_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 傳教大師將來目錄
@@ -41,7 +41,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6s0105_T_000-mulu-2
     span:
-    - front
+    - body
     - 8
     - 8
   label: 刻根本大師將來錄序
@@ -51,7 +51,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6s0105_T_000-mulu-3
     span:
-    - front
+    - body
     - 193
     - 193
   label: 進官錄上表
@@ -147,7 +147,7 @@ table_of_contents:
   label: 後記
   type: mulu
   level: 1
-hash: sha256:b232bc463ed3811f4a5c2a490dece5c1f5739a06981d4795ad6ac97ea7a1e6e9
+hash: sha256:495d3f3d3c7ba4bb3a84423e6edad221b55eb29a928e8a24085fddc091931fdf
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
